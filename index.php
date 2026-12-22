@@ -131,9 +131,9 @@ Since 2006 Homeless Diamonds has offered a platform for talent and an avenue of 
 							<div class="row">
 								<div class="4u 12u$(mobile)">
 									<article class="item">
-										<a href="magnew60.php" identifier='60' class="image fit"><img identifier='60' class='' src="hd60/HD%2060%20Cover%201.jpg" alt="" /></a>
+										<a href="magnew61.php" identifier='61' class="image fit"><img identifier='61' class='' src="hd61/HD%2061%20Cover%201.jpg" alt="" /></a>
                                         <header>
-											<h3>Summer 2026</h3>
+											<h3>Winter 2026</h3>
 										</header>
 									</article>
                                 </div>
@@ -142,6 +142,14 @@ Since 2006 Homeless Diamonds has offered a platform for talent and an avenue of 
                                 <!-- second set of covers -->
                                     
 							<div class="row">
+								<div class="4u 12u$(mobile)">
+									<article class="item">
+										<a href="magnew60.php" identifier='60' class="image fit"><img identifier='60' class='' src="hd60/HD%2060%20Cover%201.jpg" alt="" /></a>
+                                        <header>
+											<h3>Summer 2026</h3>
+										</header>
+									</article>
+                                </div>
 								<div class="4u 12u$(mobile)">
 									<article class="item">
 										<a href="magnew59.php" identifier='59' class="image fit"><img identifier='59' class='' src="hd59/HD%2059%20Cover%201.jpg" alt="" /></a>
